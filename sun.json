@@ -1,0 +1,382 @@
+{
+  "id": "sun-hiredthought",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@hiredthought Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_214e10ff23aa",
+    "display_name": "hiredthought",
+    "user_id": "@hiredthought",
+    "description": "Community Archive-derived proof-of-search sun for @hiredthought.",
+    "document_count": 31089,
+    "word_count": 505121,
+    "active_days": 2920,
+    "emissions": [
+      "Swardley",
+      "Hiredthought",
+      "Cyetain",
+      "Mapping",
+      "Think",
+      "Here"
+    ],
+    "generated_at": "2026-06-27T16:10:46.184573+00:00",
+    "color": "#f59e0b",
+    "mass": 13.133
+  },
+  "planets": [
+    {
+      "id": "planet_18e59a04205c",
+      "name": "Swardley",
+      "summary": "Archive cluster around swardley: 25845 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "swardley",
+        "time",
+        "good",
+        "thanks",
+        "work"
+      ],
+      "artifacts": [
+        {
+          "id": "art_c84e1f82c6b3",
+          "title": "Swardley receipt from 2021-04-14",
+          "excerpt": "Posting this because I need to hear it. It's about focus. https://t.co/BjuYG16vyi",
+          "source_document_id": "1382350263059644418",
+          "timestamp": "2021-04-14T15:09:20+00:00",
+          "url": "https://x.com/hiredthought/status/1382350263059644418",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: swardley, time, good, thanks."
+        },
+        {
+          "id": "art_99234ba58dc9",
+          "title": "Swardley receipt from 2020-01-06",
+          "excerpt": "Do any of my infosec friends have recommendations for beginner-level OSINT?",
+          "source_document_id": "1214324477347221508",
+          "timestamp": "2020-01-06T23:14:51+00:00",
+          "url": "https://x.com/hiredthought/status/1214324477347221508",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: swardley, time, good, thanks."
+        },
+        {
+          "id": "art_2ece29391e44",
+          "title": "Swardley receipt from 2020-10-24",
+          "excerpt": "At least 25% of my job as a consultant is to read books on behalf of people who won't.",
+          "source_document_id": "1320047599278317568",
+          "timestamp": "2020-10-24T17:00:47+00:00",
+          "url": "https://x.com/hiredthought/status/1320047599278317568",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: swardley, time, good, thanks."
+        },
+        {
+          "id": "art_b6cba3dd14a2",
+          "title": "Swardley receipt from 2022-01-09",
+          "excerpt": "if you know parents of school age kids, be advised they are STRESSED OUT",
+          "source_document_id": "1480219745131630600",
+          "timestamp": "2022-01-09T16:47:43+00:00",
+          "url": "https://x.com/hiredthought/status/1480219745131630600",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: swardley, time, good, thanks."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_c6ec5db4df21",
+      "proof_score": 1,
+      "mass": 38.694,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_0ddab83c40f7",
+      "name": "Hiredthought",
+      "summary": "Archive cluster around hiredthought: 1379 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "hiredthought",
+        "mapping",
+        "wardley",
+        "cyetain",
+        "catswetel"
+      ],
+      "artifacts": [
+        {
+          "id": "art_64b626ed14b2",
+          "title": "Hiredthought receipt from 2021-05-03",
+          "excerpt": "Just a friendly heads-up that your organization can book me for a practical 90m introduction to #WardleyMaps (as in, everybody makes a map and practices the strategic thinking process, with time for Q&amp;A). Email ben at hiredthought dot com for details.",
+          "source_document_id": "1389248636802981890",
+          "timestamp": "2021-05-03T16:01:00+00:00",
+          "url": "https://x.com/hiredthought/status/1389248636802981890",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: hiredthought, mapping, wardley, cyetain."
+        },
+        {
+          "id": "art_7d01ea9ae7d1",
+          "title": "Hiredthought receipt from 2021-01-21",
+          "excerpt": "This year, I want to talk to as many people about #WardleyMaps as I can.\n\nLooking for help?\n* DM me on here.\n* email ben at hiredthought dot com\n* chat on https://t.co/QiTOKBJVvu\n\nI'll do my best.",
+          "source_document_id": "1352303116872523779",
+          "timestamp": "2021-01-21T17:12:42+00:00",
+          "url": "https://x.com/hiredthought/status/1352303116872523779",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: hiredthought, mapping, wardley, cyetain."
+        },
+        {
+          "id": "art_4f757c0019ba",
+          "title": "Hiredthought receipt from 2021-09-14",
+          "excerpt": "Bring this course to your ENTIRE organization with pay-what-you-can pricing. Yeah I'm serious.\n\nLet me know what you can put on the company card, and I'll connect you with an enrollment link for anyone in your company.\n\nEmail me for details: ben at hiredthought dot com https://t.co/U6SSj6JLVm",
+          "source_document_id": "1437895822465716229",
+          "timestamp": "2021-09-14T21:47:33+00:00",
+          "url": "https://x.com/hiredthought/status/1437895822465716229",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: hiredthought, mapping, wardley, cyetain."
+        },
+        {
+          "id": "art_d105c4fce71d",
+          "title": "Hiredthought receipt from 2022-06-06",
+          "excerpt": "Dear @cyetain,\n\nGiven that designs design us, I would love to hear you rant about how currency is design and how it designs us, too.\n\nLove,\n @HiredThought",
+          "source_document_id": "1533914496158384131",
+          "timestamp": "2022-06-06T20:51:29+00:00",
+          "url": "https://x.com/hiredthought/status/1533914496158384131",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: hiredthought, mapping, wardley, cyetain."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_7986f3924634",
+      "proof_score": 1,
+      "mass": 30.257,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_31de557a6203",
+      "name": "Cyetain",
+      "summary": "Archive cluster around cyetain: 1163 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "cyetain",
+        "think",
+        "catswetel",
+        "present",
+        "somesheep"
+      ],
+      "artifacts": [
+        {
+          "id": "art_4c2790a69cae",
+          "title": "Cyetain receipt from 2021-08-18",
+          "excerpt": "The parts\n\n don't\n\nfit.\n\nWhole parts, as parts of wholes (as @cyetain taught me). https://t.co/Ni6f1YZN2P",
+          "source_document_id": "1427993352360898560",
+          "timestamp": "2021-08-18T13:58:40+00:00",
+          "url": "https://x.com/hiredthought/status/1427993352360898560",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: cyetain, think, catswetel, present."
+        },
+        {
+          "id": "art_12dcbe6b5227",
+          "title": "Cyetain receipt from 2021-04-10",
+          "excerpt": "@johncutlefish @cyetain we've been working on this https://t.co/AUka8KoULp",
+          "source_document_id": "1380720565607104520",
+          "timestamp": "2021-04-10T03:13:30+00:00",
+          "url": "https://x.com/hiredthought/status/1380720565607104520",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: cyetain, think, catswetel, present."
+        },
+        {
+          "id": "art_40992619924a",
+          "title": "Cyetain receipt from 2022-09-30",
+          "excerpt": "\"People get stuck for two reasons. Either they're overconstrained and struggling to follow all the rules, or they're underconstrained and overwhelmed by choice.\"\n-- a rough paraphrasing of @cyetain",
+          "source_document_id": "1575817908743467013",
+          "timestamp": "2022-09-30T12:00:41+00:00",
+          "url": "https://x.com/hiredthought/status/1575817908743467013",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: cyetain, think, catswetel, present."
+        },
+        {
+          "id": "art_22273c0615d5",
+          "title": "Cyetain receipt from 2022-05-21",
+          "excerpt": "Summing up @cyetain's \"Ideal Present\" in a tweet.\n\nYour ideal future (Y) is a GUESS, limited by what you can imagine today (X). So it's gonna be WRONG.\n\nIdeal Present: Instead of aiming for that future (Y), aim for a version of today (X1), where futures _like_ it could come true. https://t.co/xinRSlRxMw",
+          "source_document_id": "1528062063041515520",
+          "timestamp": "2022-05-21T17:16:00+00:00",
+          "url": "https://x.com/hiredthought/status/1528062063041515520",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: cyetain, think, catswetel, present."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_52ec598eac63",
+      "proof_score": 1,
+      "mass": 29.639,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_c032ffc775bd",
+      "name": "Mapping",
+      "summary": "Archive cluster around mapping: 855 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "mapping",
+        "wardley",
+        "here",
+        "wardleymaps",
+        "map"
+      ],
+      "artifacts": [
+        {
+          "id": "art_7a36a51618f4",
+          "title": "Mapping receipt from 2021-02-22",
+          "excerpt": "Wardley Mapping Learning Pathways:\n\"before you learn X, consider learning Y\"\n\nThis is a request for comments. There's much that is missing or wrong, so your help is needed!\n\nThis Miro board will remain available indefinitely and will be updated over time.\nhttps://t.co/c1SNmpVt8Q https://t.co/rcHBX5msKH",
+          "source_document_id": "1363864880005193729",
+          "timestamp": "2021-02-22T14:55:01+00:00",
+          "url": "https://x.com/hiredthought/status/1363864880005193729",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: mapping, wardley, here, wardleymaps."
+        },
+        {
+          "id": "art_81a61dcfe91b",
+          "title": "Mapping receipt from 2021-02-10",
+          "excerpt": "Made this today. You can do Wardley Mapping. I believe in you. It's easier than you think. #WardleyMaps\nhttps://t.co/0dxojFjwra",
+          "source_document_id": "1359548434592780296",
+          "timestamp": "2021-02-10T17:03:00+00:00",
+          "url": "https://x.com/hiredthought/status/1359548434592780296",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: mapping, wardley, here, wardleymaps."
+        },
+        {
+          "id": "art_55c0f5494fb2",
+          "title": "Mapping receipt from 2022-01-14",
+          "excerpt": "Wardley Mapping is strategy for the self-taught.\n\n🗺 Make a map.\n🤯 Get insight.\n✅ Act on it.\n💫 Repeat.\n\nFree for the patient: https://t.co/2XalVvM2F7\nFast for everyone else: https://t.co/q2JbMVqx9f",
+          "source_document_id": "1481907091786895361",
+          "timestamp": "2022-01-14T08:32:37+00:00",
+          "url": "https://x.com/hiredthought/status/1481907091786895361",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: mapping, wardley, here, wardleymaps."
+        },
+        {
+          "id": "art_59feeb29c57d",
+          "title": "Mapping receipt from 2021-04-22",
+          "excerpt": "Wardley Mapping isn't just for tech.\n\nWardley Mapping isn't just for enterprise companies.\n\nWardley Mapping isn't just for executives.\n\nIt's for anyone who wants to design purposeful systems.\n\nIt's for anyone who wants life to be used well.",
+          "source_document_id": "1385213217023184898",
+          "timestamp": "2021-04-22T12:45:41+00:00",
+          "url": "https://x.com/hiredthought/status/1385213217023184898",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: mapping, wardley, here, wardleymaps."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_dd8a7fb6c057",
+      "proof_score": 1,
+      "mass": 29.728,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_59d845d8d5fe",
+      "name": "Think",
+      "summary": "Archive cluster around think: 970 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "don",
+        "might",
+        "way",
+        "work"
+      ],
+      "artifacts": [
+        {
+          "id": "art_a9a2cc0e82ce",
+          "title": "Think receipt from 2021-02-24",
+          "excerpt": "I'm studying Donald A Schön's work on reflective practitionership and got this rare talk from Iowa State University transcribed. I'm still working through it, but I thought you might enjoy it also if you, like I, want to understand how we think in action.\nhttps://t.co/0jI3HfcD9f",
+          "source_document_id": "1364616745584066560",
+          "timestamp": "2021-02-24T16:42:40+00:00",
+          "url": "https://x.com/hiredthought/status/1364616745584066560",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, might, way."
+        },
+        {
+          "id": "art_7f2c7d472167",
+          "title": "Think receipt from 2021-09-16",
+          "excerpt": "pondering something @tristanles helped me think through https://t.co/Erh50rW0aI",
+          "source_document_id": "1438531944082513937",
+          "timestamp": "2021-09-16T15:55:16+00:00",
+          "url": "https://x.com/hiredthought/status/1438531944082513937",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, might, way."
+        },
+        {
+          "id": "art_c55674f4e2fa",
+          "title": "Think receipt from 2020-03-01",
+          "excerpt": "It is entirely plausible to run successful online-only conference events that people enjoy thoroughly. I think we'll start to see examples in the coming months. The facilitation methods, event structures, and tools are all accessible and functional enough today.",
+          "source_document_id": "1233996946534207489",
+          "timestamp": "2020-03-01T06:06:13+00:00",
+          "url": "https://x.com/hiredthought/status/1233996946534207489",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, might, way."
+        },
+        {
+          "id": "art_db974d038747",
+          "title": "Think receipt from 2020-01-24",
+          "excerpt": "You may think you're implementing technology or methodology, but what you're really doing is trying to meet unmet needs.",
+          "source_document_id": "1220737739634675716",
+          "timestamp": "2020-01-24T15:58:51+00:00",
+          "url": "https://x.com/hiredthought/status/1220737739634675716",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, might, way."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_e8282105ee4e",
+      "proof_score": 1,
+      "mass": 30.374,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_179506b1958a",
+      "name": "Here",
+      "summary": "Archive cluster around here: 877 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "here",
+        "map",
+        "know",
+        "good",
+        "wardleymaps"
+      ],
+      "artifacts": [
+        {
+          "id": "art_be7acea33eeb",
+          "title": "Here receipt from 2019-02-04",
+          "excerpt": "Very happy to share a new #wardleymaps reference microsite. Special thanks to @tasshinfogleman for his contribution, feedback, and encouragement! Here's the post...\nhttps://t.co/VN8laRxGH9",
+          "source_document_id": "1092409692096221186",
+          "timestamp": "2019-02-04T13:09:01+00:00",
+          "url": "https://x.com/hiredthought/status/1092409692096221186",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, map, know, good."
+        },
+        {
+          "id": "art_e73d07e42ba0",
+          "title": "Here receipt from 2020-12-20",
+          "excerpt": "Here you go, late night twitter. https://t.co/XNruHKzX8k",
+          "source_document_id": "1340530828464578560",
+          "timestamp": "2020-12-20T05:33:50+00:00",
+          "url": "https://x.com/hiredthought/status/1340530828464578560",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, map, know, good."
+        },
+        {
+          "id": "art_87fda37bad82",
+          "title": "Here receipt from 2018-10-03",
+          "excerpt": "If anyone is following along at #map18 @map_camp and is wondering, \"what the hell are maps?\" Here's an intro: https://t.co/PmJrmnR1if",
+          "source_document_id": "1047413701047988225",
+          "timestamp": "2018-10-03T09:11:00+00:00",
+          "url": "https://x.com/hiredthought/status/1047413701047988225",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, map, know, good."
+        },
+        {
+          "id": "art_d5f7b178b706",
+          "title": "Here receipt from 2018-10-17",
+          "excerpt": "Too many people haven't seen #WardleyMapping in action... so here's a walk-through about breakfast burritos. 🌯 https://t.co/fUimWZVksL",
+          "source_document_id": "1052531931705958405",
+          "timestamp": "2018-10-17T12:09:02+00:00",
+          "url": "https://x.com/hiredthought/status/1052531931705958405",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, map, know, good."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_baf89c04c0e9",
+      "proof_score": 1,
+      "mass": 29.235,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
